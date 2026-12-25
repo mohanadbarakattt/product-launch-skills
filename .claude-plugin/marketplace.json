@@ -1,0 +1,14 @@
+{
+  "name": "product-launch-skills",
+  "owner": {
+    "name": "Mohanad Barakat"
+  },
+  "description": "From \"is this worth building\" to the first paying customers, with a pass mark set before the test.",
+  "plugins": [
+    {
+      "name": "product-launch",
+      "source": "./",
+      "description": "From \"is this worth building\" to the first paying customers, with a pass mark set before the test."
+    }
+  ]
+}
