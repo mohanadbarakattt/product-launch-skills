@@ -1,0 +1,23 @@
+{
+  "name": "product-launch",
+  "version": "1.0.0",
+  "description": "From \"is this worth building\" to the first paying customers, with a pass mark set before the test.",
+  "author": {
+    "name": "Mohanad Barakat"
+  },
+  "homepage": "https://mbai-group.com/open-source",
+  "repository": "https://github.com/mohanadbarakattt/product-launch-skills",
+  "license": "MIT",
+  "keywords": [
+    "startup",
+    "product-launch",
+    "mvp",
+    "pricing",
+    "market-research",
+    "indie-hacker",
+    "validation",
+    "claude-skills",
+    "claude-code",
+    "agent-skills"
+  ]
+}
